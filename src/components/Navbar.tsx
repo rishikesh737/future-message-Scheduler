@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
 import Logout from './Logout';
 
-function Navbar({ auth }: { auth?: boolean }) {
-    // The shared className for the buttons
+// Update the function signature to accept the signOut prop
+function Navbar({ auth, signOut }: { auth?: boolean, signOut?: () => void }) {
     const buttonStyle = "inline-block cursor-pointer rounded-md bg-gray-800 px-4 py-3 text-center text-sm font-semibold uppercase text-white transition duration-200 ease-in-out hover:bg-gray-900";
 
     return (
@@ -26,7 +26,8 @@ function Navbar({ auth }: { auth?: boolean }) {
                     </li>
                     {auth && (
                         <li>
-                            <Logout />
+                            {/* Pass the signOut prop to the Logout component */}
+                            <Logout signOut={signOut} />
                         </li>
                     )}
                 </ul>

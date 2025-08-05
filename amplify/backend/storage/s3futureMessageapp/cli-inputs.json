@@ -1,0 +1,14 @@
+{
+  "resourceName": "s3futureMessageapp",
+  "policyUUID": "f0e80d6f",
+  "bucketName": "buckets3futuremessage",
+  "storageAccess": "auth",
+  "guestAccess": [],
+  "authAccess": [
+    "CREATE_AND_UPDATE",
+    "READ",
+    "DELETE"
+  ],
+  "triggerFunction": "NONE",
+  "groupAccess": {}
+}

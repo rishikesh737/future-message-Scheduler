@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "api": {
+      "futuremessageapp": [
+        "Query"
+      ]
+    },
+    "storage": {
+      "s3futureMessageapp": [
+        "read"
+      ]
+    }
+  },
+  "lambdaLayers": [],
+  "environmentVariableList": [
+    {
+      "cloudFormationParameterName": "messageTableName",
+      "environmentVariableName": "MESSAGE_TABLE_NAME"
+    },
+    {
+      "cloudFormationParameterName": "messageBucketName",
+      "environmentVariableName": "MESSAGE_BUCKET_NAME"
+    }
+  ]
+}

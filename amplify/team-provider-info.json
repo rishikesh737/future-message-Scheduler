@@ -1,0 +1,34 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-futuremessageapp-dev-3bbce-authRole",
+      "UnauthRoleArn": "arn:aws:iam::211801006641:role/amplify-futuremessageapp-dev-3bbce-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::211801006641:role/amplify-futuremessageapp-dev-3bbce-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-futuremessageapp-dev-3bbce-deployment",
+      "UnauthRoleName": "amplify-futuremessageapp-dev-3bbce-unauthRole",
+      "StackName": "amplify-futuremessageapp-dev-3bbce",
+      "StackId": "arn:aws:cloudformation:us-east-1:211801006641:stack/amplify-futuremessageapp-dev-3bbce/f7916610-7093-11f0-93c6-0e22b8970e81",
+      "AmplifyAppId": "d3m7ds590ag4rd"
+    },
+    "categories": {
+      "auth": {
+        "futuremessageapp4c1cec32": {}
+      },
+      "api": {
+        "futuremessageapp": {}
+      },
+      "storage": {
+        "s3futureMessageapp": {}
+      },
+      "function": {
+        "scheduleMessageFunction": {
+          "messageTableName": "!Ref apifuturemessageappMessageTable",
+          "messageBucketName": "!Ref s3futureMessageappBucket",
+          "deploymentBucketName": "amplify-futuremessageapp-dev-3bbce-deployment",
+          "s3Key": "amplify-builds/scheduleMessageFunction-735636446d4d7842494c-build.zip"
+        }
+      }
+    }
+  }
+}
