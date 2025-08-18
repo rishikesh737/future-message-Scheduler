@@ -1,0 +1,15 @@
+{
+  "resourceName": "s3b8e77e05",
+  "policyUUID": "b8e77e05",
+  "bucketName": "futuremessageschedulebucket",
+  "storageAccess": "authAndGuest",
+  "guestAccess": [
+    "READ"
+  ],
+  "authAccess": [
+    "CREATE_AND_UPDATE",
+    "READ"
+  ],
+  "triggerFunction": "NONE",
+  "groupAccess": {}
+}

@@ -1,33 +1,41 @@
 {
   "dev": {
     "awscloudformation": {
-      "AuthRoleName": "amplify-futuremessageapp-dev-3bbce-authRole",
-      "UnauthRoleArn": "arn:aws:iam::211801006641:role/amplify-futuremessageapp-dev-3bbce-unauthRole",
-      "AuthRoleArn": "arn:aws:iam::211801006641:role/amplify-futuremessageapp-dev-3bbce-authRole",
+      "AuthRoleName": "amplify-futuremessageschedul-dev-b39ce-authRole",
+      "UnauthRoleArn": "arn:aws:iam::211801006641:role/amplify-futuremessageschedul-dev-b39ce-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::211801006641:role/amplify-futuremessageschedul-dev-b39ce-authRole",
       "Region": "us-east-1",
-      "DeploymentBucketName": "amplify-futuremessageapp-dev-3bbce-deployment",
-      "UnauthRoleName": "amplify-futuremessageapp-dev-3bbce-unauthRole",
-      "StackName": "amplify-futuremessageapp-dev-3bbce",
-      "StackId": "arn:aws:cloudformation:us-east-1:211801006641:stack/amplify-futuremessageapp-dev-3bbce/f7916610-7093-11f0-93c6-0e22b8970e81",
-      "AmplifyAppId": "d3m7ds590ag4rd"
+      "DeploymentBucketName": "amplify-futuremessageschedul-dev-b39ce-deployment",
+      "UnauthRoleName": "amplify-futuremessageschedul-dev-b39ce-unauthRole",
+      "StackName": "amplify-futuremessageschedul-dev-b39ce",
+      "StackId": "arn:aws:cloudformation:us-east-1:211801006641:stack/amplify-futuremessageschedul-dev-b39ce/c9ed5120-7916-11f0-bcdf-0afff33ab877",
+      "AmplifyAppId": "d1auhcvq5ya6wd",
+      "APIGatewayAuthURL": "https://s3.amazonaws.com/amplify-futuremessageschedul-dev-b39ce-deployment/amplify-cfn-templates/api/APIGatewayAuthStack.json"
     },
     "categories": {
       "auth": {
-        "futuremessageapp4c1cec32": {}
-      },
-      "api": {
-        "futuremessageapp": {}
-      },
-      "storage": {
-        "s3futureMessageapp": {}
+        "futuremessageschedula5e50bbd": {}
       },
       "function": {
+        "futuremessageschedul3a9f1136": {
+          "messageTableName": "dynamo64728262",
+          "messageBucketName": "futuremessageschedulebucket",
+          "deploymentBucketName": "amplify-futuremessageschedul-dev-b39ce-deployment",
+          "s3Key": "amplify-builds/futuremessageschedul3a9f1136-2f6c50597372436a5461-build.zip"
+        },
         "scheduleMessageFunction": {
-          "messageTableName": "!Ref apifuturemessageappMessageTable",
-          "messageBucketName": "!Ref s3futureMessageappBucket",
-          "deploymentBucketName": "amplify-futuremessageapp-dev-3bbce-deployment",
-          "s3Key": "amplify-builds/scheduleMessageFunction-735636446d4d7842494c-build.zip"
+          "tableName": "dynamo64728262",
+          "bucketName": "s3b8e77e05",
+          "deploymentBucketName": "amplify-futuremessageschedul-dev-b39ce-deployment",
+          "s3Key": "amplify-builds/scheduleMessageFunction-664c4171717569476c6b-build.zip"
         }
+      },
+      "storage": {
+        "s3b8e77e05": {},
+        "dynamo64728262": {}
+      },
+      "api": {
+        "messageapprestapi": {}
       }
     }
   }

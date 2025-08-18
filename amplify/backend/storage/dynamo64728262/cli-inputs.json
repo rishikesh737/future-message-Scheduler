@@ -1,0 +1,10 @@
+{
+  "resourceName": "dynamo64728262",
+  "tableName": "dynamTable",
+  "partitionKey": {
+    "fieldName": "id",
+    "fieldType": "string"
+  },
+  "gsi": [],
+  "triggerFunctions": []
+}

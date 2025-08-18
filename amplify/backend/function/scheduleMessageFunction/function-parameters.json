@@ -1,25 +1,24 @@
 {
   "permissions": {
-    "api": {
-      "futuremessageapp": [
-        "Query"
-      ]
-    },
     "storage": {
-      "s3futureMessageapp": [
+      "s3b8e77e05": [
         "read"
+      ],
+      "dynamo64728262": [
+        "read",
+        "update"
       ]
     }
   },
   "lambdaLayers": [],
   "environmentVariableList": [
     {
-      "cloudFormationParameterName": "messageTableName",
-      "environmentVariableName": "MESSAGE_TABLE_NAME"
+      "cloudFormationParameterName": "tableName",
+      "environmentVariableName": "TABLE_NAME"
     },
     {
-      "cloudFormationParameterName": "messageBucketName",
-      "environmentVariableName": "MESSAGE_BUCKET_NAME"
+      "cloudFormationParameterName": "bucketName",
+      "environmentVariableName": "BUCKET_NAME"
     }
   ]
 }

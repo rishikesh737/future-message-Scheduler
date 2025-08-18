@@ -1,39 +1,22 @@
 {
   "api": {
-    "futuremessageapp": {
+    "messageapprestapi": {
       "dependsOn": [
         {
           "attributes": [
-            "UserPoolId"
+            "Name",
+            "Arn"
           ],
-          "category": "auth",
-          "resourceName": "futuremessageapp4c1cec32"
+          "category": "function",
+          "resourceName": "futuremessageschedul3a9f1136"
         }
       ],
-      "output": {
-        "authConfig": {
-          "additionalAuthenticationProviders": [
-            {
-              "authenticationType": "AMAZON_COGNITO_USER_POOLS",
-              "userPoolConfig": {
-                "userPoolId": "authfuturemessageapp4c1cec32"
-              }
-            }
-          ],
-          "defaultAuthentication": {
-            "apiKeyConfig": {
-              "apiKeyExpirationDays": 7
-            },
-            "authenticationType": "API_KEY"
-          }
-        }
-      },
       "providerPlugin": "awscloudformation",
-      "service": "AppSync"
+      "service": "API Gateway"
     }
   },
   "auth": {
-    "futuremessageapp4c1cec32": {
+    "futuremessageschedula5e50bbd": {
       "customAuth": false,
       "dependsOn": [],
       "frontendAuthConfig": {
@@ -50,9 +33,7 @@
           "NAME"
         ],
         "socialProviders": [],
-        "usernameAttributes": [
-          "EMAIL"
-        ],
+        "usernameAttributes": [],
         "verificationMechanisms": [
           "EMAIL"
         ]
@@ -62,66 +43,66 @@
     }
   },
   "function": {
-    "scheduleMessageFunction": {
+    "futuremessageschedul3a9f1136": {
       "build": true,
       "dependsOn": [
-        {
-          "attributes": [
-            "GraphQLAPIIdOutput",
-            "GraphQLAPIEndpointOutput",
-            "GraphQLAPIKeyOutput"
-          ],
-          "category": "api",
-          "resourceName": "futuremessageapp"
-        },
         {
           "attributes": [
             "BucketName"
           ],
           "category": "storage",
-          "resourceName": "s3futureMessageapp"
+          "resourceName": "s3b8e77e05"
+        },
+        {
+          "attributes": [
+            "Name",
+            "Arn",
+            "StreamArn"
+          ],
+          "category": "storage",
+          "resourceName": "dynamo64728262"
+        }
+      ],
+      "providerPlugin": "awscloudformation",
+      "service": "Lambda"
+    },
+    "scheduleMessageFunction": {
+      "build": true,
+      "dependsOn": [
+        {
+          "attributes": [
+            "BucketName"
+          ],
+          "category": "storage",
+          "resourceName": "s3b8e77e05"
+        },
+        {
+          "attributes": [
+            "Name",
+            "Arn",
+            "StreamArn"
+          ],
+          "category": "storage",
+          "resourceName": "dynamo64728262"
+        },
+        {
+          "attributes": [
+            "UserPoolId"
+          ],
+          "category": "auth",
+          "resourceName": "futuremessageschedula5e50bbd"
         }
       ],
       "providerPlugin": "awscloudformation",
       "service": "Lambda"
     }
   },
-  "parameters": {
-    "AMPLIFY_function_scheduleMessageFunction_deploymentBucketName": {
-      "usedBy": [
-        {
-          "category": "function",
-          "resourceName": "scheduleMessageFunction"
-        }
-      ]
-    },
-    "AMPLIFY_function_scheduleMessageFunction_messageBucketName": {
-      "usedBy": [
-        {
-          "category": "function",
-          "resourceName": "scheduleMessageFunction"
-        }
-      ]
-    },
-    "AMPLIFY_function_scheduleMessageFunction_messageTableName": {
-      "usedBy": [
-        {
-          "category": "function",
-          "resourceName": "scheduleMessageFunction"
-        }
-      ]
-    },
-    "AMPLIFY_function_scheduleMessageFunction_s3Key": {
-      "usedBy": [
-        {
-          "category": "function",
-          "resourceName": "scheduleMessageFunction"
-        }
-      ]
-    }
-  },
   "storage": {
-    "s3futureMessageapp": {
+    "dynamo64728262": {
+      "providerPlugin": "awscloudformation",
+      "service": "DynamoDB"
+    },
+    "s3b8e77e05": {
       "dependsOn": [],
       "providerPlugin": "awscloudformation",
       "service": "S3"

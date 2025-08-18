@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "storage": {
+      "s3b8e77e05": [
+        "create",
+        "read",
+        "update",
+        "delete"
+      ],
+      "dynamo64728262": [
+        "create",
+        "read",
+        "update",
+        "delete"
+      ]
+    }
+  },
+  "lambdaLayers": [],
+  "environmentVariableList": [
+    {
+      "cloudFormationParameterName": "messageTableName",
+      "environmentVariableName": "MESSAGE_TABLE_NAME"
+    },
+    {
+      "cloudFormationParameterName": "messageBucketName",
+      "environmentVariableName": "MESSAGE_BUCKET_NAME"
+    }
+  ]
+}

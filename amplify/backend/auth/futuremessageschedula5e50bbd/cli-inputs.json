@@ -1,10 +1,10 @@
 {
   "version": "1",
   "cognitoConfig": {
-    "identityPoolName": "futuremessageapp4c1cec32_identitypool_4c1cec32",
-    "allowUnauthenticatedIdentities": false,
-    "resourceNameTruncated": "future4c1cec32",
-    "userPoolName": "futuremessageapp4c1cec32_userpool_4c1cec32",
+    "identityPoolName": "futuremessageschedula5e50bbd_identitypool_a5e50bbd",
+    "allowUnauthenticatedIdentities": true,
+    "resourceNameTruncated": "futurea5e50bbd",
+    "userPoolName": "futuremessageschedula5e50bbd_userpool_a5e50bbd",
     "autoVerifiedAttributes": [
       "email"
     ],
@@ -32,19 +32,30 @@
     "userpoolClientReadAttributes": [
       "email"
     ],
-    "userpoolClientLambdaRole": "future4c1cec32_userpoolclient_lambda_role",
+    "userpoolClientLambdaRole": "futurea5e50bbd_userpoolclient_lambda_role",
     "userpoolClientSetAttributes": false,
-    "sharedId": "4c1cec32",
-    "resourceName": "futuremessageapp4c1cec32",
+    "sharedId": "a5e50bbd",
+    "resourceName": "futuremessageschedula5e50bbd",
     "authSelections": "identityPoolAndUserPool",
     "useDefault": "default",
-    "usernameAttributes": [
-      "email"
-    ],
     "triggers": {},
     "userPoolGroupList": [],
     "serviceName": "Cognito",
     "usernameCaseSensitive": false,
-    "useEnabledMfas": true
+    "useEnabledMfas": true,
+    "authRoleArn": {
+      "Fn::GetAtt": [
+        "AuthRole",
+        "Arn"
+      ]
+    },
+    "unauthRoleArn": {
+      "Fn::GetAtt": [
+        "UnauthRole",
+        "Arn"
+      ]
+    },
+    "breakCircularDependency": true,
+    "dependsOn": []
   }
 }

@@ -1,6 +1,9 @@
 [
   {
-    "Action": [],
-    "Resource": []
+    "Action": ["ses:SendEmail"],
+    "Resource": [
+      "arn:aws:ses:us-east-1:211801006641:identity/rishikeshpednekar34@gmail.com"
+    ],
+    "Effect": "Allow"
   }
 ]
