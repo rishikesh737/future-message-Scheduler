@@ -1,16 +1,15 @@
 'use client'
-import { useFormStatus } from 'react-dom'
+import React from 'react';
 
 function SubmitButton() {
-	const { pending } = useFormStatus()
-	return (
-		<button
-			className={`btn btn-secondary ${pending && 'btn-disabled'}`}
-			type="submit"
-		>
-			Submit
-		</button>
-	)
+    return (
+        <button
+            className={`btn btn-secondary`}
+            type="submit"
+        >
+            Submit
+        </button>
+    )
 }
 
 export default SubmitButton
