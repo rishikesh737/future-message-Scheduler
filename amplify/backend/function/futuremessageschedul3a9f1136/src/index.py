@@ -55,7 +55,7 @@ def handle_post(event):
     message_content = body['message']
     s3_client.put_object(
         Bucket=bucket_name,
-        Key=f'public/{message_id}.txt',
+        Key=f'private/{message_id}.txt',
         Body=message_content.encode('utf-8')
     )
 
@@ -67,8 +67,7 @@ def handle_post(event):
         'deliveryDate': body['deliveryDate'],
         'timezone': body['timezone'],
         'createdAt': datetime.now(timezone.utc).isoformat(),
-        'status': 'PENDING',
-        'owner': body['owner']
+        'status': 'PENDING'
     }
     table.put_item(Item=item)
     
@@ -90,7 +89,7 @@ def handle_get_single(message_id):
         return not_found_response("Message not found.")
 
     # Get message content from S3
-    s3_object = s3_client.get_object(Bucket=bucket_name, Key=f'public/{message_id}.txt')
+    s3_object = s3_client.get_object(Bucket=bucket_name, Key=f'private/{message_id}.txt')
     message_content = s3_object['Body'].read().decode('utf-8')
     item['message'] = message_content
 
@@ -122,7 +121,7 @@ def handle_delete(message_id):
     table.delete_item(Key={'id': message_id})
     
     # Delete file from S3
-    s3_client.delete_object(Bucket=bucket_name, Key=f'public/{message_id}.txt')
+    s3_client.delete_object(Bucket=bucket_name, Key=f'private/{message_id}.txt')
     
     return {
         'statusCode': 200,

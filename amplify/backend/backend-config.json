@@ -84,17 +84,76 @@
           ],
           "category": "storage",
           "resourceName": "dynamo64728262"
-        },
-        {
-          "attributes": [
-            "UserPoolId"
-          ],
-          "category": "auth",
-          "resourceName": "futuremessageschedula5e50bbd"
         }
       ],
       "providerPlugin": "awscloudformation",
       "service": "Lambda"
+    }
+  },
+  "parameters": {
+    "AMPLIFY_function_futuremessageschedul3a9f1136_deploymentBucketName": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "futuremessageschedul3a9f1136"
+        }
+      ]
+    },
+    "AMPLIFY_function_futuremessageschedul3a9f1136_messageBucketName": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "futuremessageschedul3a9f1136"
+        }
+      ]
+    },
+    "AMPLIFY_function_futuremessageschedul3a9f1136_messageTableName": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "futuremessageschedul3a9f1136"
+        }
+      ]
+    },
+    "AMPLIFY_function_futuremessageschedul3a9f1136_s3Key": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "futuremessageschedul3a9f1136"
+        }
+      ]
+    },
+    "AMPLIFY_function_scheduleMessageFunction_bucketName": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "scheduleMessageFunction"
+        }
+      ]
+    },
+    "AMPLIFY_function_scheduleMessageFunction_deploymentBucketName": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "scheduleMessageFunction"
+        }
+      ]
+    },
+    "AMPLIFY_function_scheduleMessageFunction_s3Key": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "scheduleMessageFunction"
+        }
+      ]
+    },
+    "AMPLIFY_function_scheduleMessageFunction_tableName": {
+      "usedBy": [
+        {
+          "category": "function",
+          "resourceName": "scheduleMessageFunction"
+        }
+      ]
     }
   },
   "storage": {

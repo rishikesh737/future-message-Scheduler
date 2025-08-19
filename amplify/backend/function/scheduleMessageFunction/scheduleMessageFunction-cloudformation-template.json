@@ -37,10 +37,6 @@
     "storagedynamo64728262StreamArn": {
       "Type": "String",
       "Default": "storagedynamo64728262StreamArn"
-    },
-    "authUserPoolId": {
-      "Type": "String",
-      "Description": "Cognito User Pool ID for authentication"
     }
   },
   "Conditions": {
@@ -113,9 +109,6 @@
             },
             "BUCKET_NAME": {
               "Ref": "bucketName"
-            },
-            "AUTH_FUTUREMESSAGESCHEDULA5E50BBD_USERPOOLID": {
-              "Ref": "authUserPoolId"
             }
           }
         },
